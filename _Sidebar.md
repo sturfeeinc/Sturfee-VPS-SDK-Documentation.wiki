@@ -20,22 +20,29 @@
           <blockQuote>
             <details>
               <summary>Constants</summary>
-            </details>
+                <li>ScanProperties</li>
+            </details>          
             <details>
-              <summary>Events</summary>
-            </details>
+              <summary>Events</summary
+                <li>SturfeeEventManager</li>
+            </details>        
             <details>
               <summary>Features</summary>
+                <li>SturfeeConfiguration</li>
+                <li>SturfeeSubscriptionManager</li>
             </details>
             <details>
               <summary>Localization</summary>
-            </details>
+                <li>ErrorType</li>
+            </details>  
             <details>
               <summary>Models</summary>
                 <blockQuote>
-                <details>
-                  <summary>Location</summary>
-                </details>
+                  <details>
+                    <summary>Location</summary>
+                       <li>GpsPosition</li>
+                       <li>UtmPosition</li>
+                  </details>
                 </blockQuote>
             </details>
             <details>
@@ -43,25 +50,64 @@
                 <blockQuote>
                 <details>
                   <summary>Interfaces</summary>
+                     <li>IGpsProvider</li>
+                     <li>IImuProvider</li>
+                     <li>IVideoProvider</li>
                 </details>
                 </blockQuote>
             </details>
             <details>
               <summary>Session</summary>
+                <li>XRSessionManager</li>
+                  <blockQuote>
+                  <details>
+                    <summary>XRSessionManager</summary>
+                       <li>PerformLocalization</li>
+                       <li>CreateSessionWithConfig</li>
+                       <li>GetSession</li>
+                       <li>DestroySession</li>
+                       <li>DetectSurfaceAtPoint</li>
+                       <li>GetXRCameraPosition</li>
+                       <li>GetXRCameraOrientation</li>
+                       <li>GetXRCameraLocation</li>
+                       <li>GetLocationCorrection</li>
+                       <li>GetOrientationCorrection</li>
+                       <li>GpsToLocalPosition</li>
+                       <li>LocalPositionToGps</li>
+                  </details>
+                  </blockQuote>
             </details>
             <details>
               <summary>Tile</summary>
+                <blockQuote>
+                  <details>
+                    <summary>Models</summary>
+                        <li>SturfeeUnityTile</li>
+                  </details
+                </blockQuote>
             </details>
             <details>
               <summary>Utilities</summary>
-            </details>          
+                 <li>BackgroundCameraRenderer</li>
+                 <li>OrientationUtils</li>
+              <blockQuote>
+                <details>
+                  <summary>Extensions</summary>
+                    <li>LocationExtentions</li>
+                </details>
+              </blockQuote
+            </details>
           </blockQuote>
        </details>
        <details>
           <summary>Sturfee.Unity.XR.Package</summary>
-        </details>
+            <blockQuote>
+              <details>
+                <summary>Providers</summary>
+                   Providers
+                   Provider Set
+              </details>
+            </blockQuote>
+       </details>
      </blockQuote>
 </details>
-
-
-
