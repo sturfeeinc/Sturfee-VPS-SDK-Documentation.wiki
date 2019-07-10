@@ -1,0 +1,51 @@
+
+
+public Quaternion GetOrientationCorrection ()
+
+## Description
+
+Gets the orientation correction that can be applied to ImuProvider's orientation. Before localization returns Identity Quaternion.
+This is the exact same orientation that is returned from Sturfee-VPS localization service when localization call is made. 
+
+This orientation correction(or offset orientation) which when multiplied with ImuProvider's orientation gives the orientation that can be applied to XR Camera. Refer GetXRCameraOrientation[TODO: link]
+
+#### GetOrientationCorrectionExample.cs
+
+```
+using Sturfee.Unity.XR.Core.Session;
+using Sturfee.Unity.XR.Core.Events;
+using Sturfee.Unity.XR.Core.Constants.Enums;
+
+public class GetLocationCorrectionExample : MonoBehaviour
+{  
+    private void Awake()
+    {
+        SturfeeEventManager.Instance.OnSessionReady += OnSessionReady;
+        SturfeeEventManager.Instance.OnLocalizationComplete += OnLocalizationComplete;        
+    }
+    
+    private void OnDestroy()
+    {
+        SturfeeEventManager.Instance.OnSessionReady += OnSessionReady;
+        SturfeeEventManager.Instance.OnLocalizationComplete += OnLocalizationComplete;        
+    }
+    private void OnSessionReady()
+    {
+        if(XRSessionManager.GetSession().GetOrientationCorrection() == Quaternion.Identity)
+        {
+            Debug.Log("GetOrientationCorrection() returns Identity before localization");
+        }
+        
+        XRSessionManager.GetSession().PerformLocalization();
+    }
+    
+    private void OnLocalizationComplete(AlignmentStatus status)
+    {
+        if(status == AlignmentStatus.Done)
+        {
+            Debug.Log(" Orientation correction after localization : " + XRSessionManager.GetSession().GetOrientationCorrection());          
+        }
+    }
+    
+}
+```
