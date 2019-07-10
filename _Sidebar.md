@@ -15,6 +15,6 @@
 <details>
 <summary>API Reference</summary>
 
- * Sturfee.unity.XR.Core
- * Sturfee.unity.XR.Package
+ * Sturfee.Unity.XR.Core
+ * Sturfee.Unity.XR.Package
 </details>
