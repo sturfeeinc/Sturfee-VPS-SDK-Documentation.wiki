@@ -1,4 +1,3 @@
-# Providers
 Providers drive the way the XRSession is initialized. They play one of the most important role throughout the session lifecycle. As of now, we need 3 providers as described below to create a session :
 
 ### ImuProvider 
