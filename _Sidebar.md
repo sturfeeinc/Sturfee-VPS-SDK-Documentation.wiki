@@ -100,7 +100,7 @@
           </blockQuote>
        </details>
        <details>
-          <summary>Sturfee.Unity.XR.Package</summary>
+          <summary><sub>Sturfee.Unity.XR.Package</sub></summary>
             <blockQuote>
               <details>
                 <summary>Providers</summary>
