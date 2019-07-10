@@ -1,5 +1,8 @@
+ 
+
 
 public static void CreateSessionWithConfig (XRSessionConfig config)
+
 
 ## Description 
 Start a new XR Session with the defined configuration
