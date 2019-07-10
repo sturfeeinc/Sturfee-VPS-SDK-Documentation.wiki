@@ -13,8 +13,16 @@
 </details>
 
 <details>
-<summary>API Reference</summary>
-
- * Sturfee.Unity.XR.Core
- * Sturfee.Unity.XR.Package
+  <summary>API Reference</summary>
+    <blockQuote>
+       <details>
+        <summary>Sturfee.Unity.XR.Core</summary>
+       </details>
+       <details>
+          <summary>Sturfee.Unity.XR.Package</summary>
+        </details>
+     </blockQuote>
 </details>
+
+
+
