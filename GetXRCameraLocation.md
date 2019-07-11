@@ -4,18 +4,21 @@ public Vector3 GetXRCameraLocation ()
 
 ## Description
 
-Gets position in GPS coordinate system. This position can be set on to XRCamera after converting it into Unity Local space
+Gets position in `SPS`, i.e.,Spatial Coordinate System(Lat, long). This position cannot be directly set on XRCamera's transform.position since unity doesn't work with lat, long. To set this position on XRCamera, we can either convert this position to Unity Coordinate System(`UCS`) by using [`GpsToLocalPosition`](GpsToLocalPosition) or can can call [`GetXRCameraPosition`](GetXRCameraPosition) which is equivalent to GetXRCameraLocation but returns position in `UCS`
 
-Before any localization is performed, GetXRCameraLocation() returns the position provided by GpsProvider's GPS position. After localization is performed/complete, GetXRCameraLocation() will return the vps-corrected GPS position.
+Before any localization is performed, GetXRCameraLocation() returns position provided by GpsProvider's GPS position. After localization is performed/complete, GetXRCameraLocation() will return VPS-corrected GPS position.
 
 __Note__ : If a session is initialized with ArKit/Arcore, GetXRCameraLocation() will add the relative position received from ArKit/ArCore tracking
 
-For Example : 
-  Lets say my device is at GPS: 37.12345, -121.12345 which when converted to unity local space returns (35, 86) and after localization the corrected GPS is 37.12456, -121.12456 which in unity local space is (41, 81)
+### For Example : 
+
+  Let's say our device is at GPS: 37.12345, -121.12345 whose equivalent `UCS` position is (35, 86). 
+
+After localization, we get corrected GPS from SDK which is , let's say 37.12456, -121.12456, which when  converted into `UCS` becomes (41, 81)
   
-  At any point if I move 5 meters to right and 10 meters forward, i.e., I move by a relative position of(5, 10) then
+  At any point if we move 5 meters to right and 10 meters forward, i.e., we move by a relative position of(5, 10) then
    1. __Without ArKit/ArCore__ : Without ArKit/ArCore phone cannot determine this relative position so the position returned by GetXRCameraLocation() will always be (37.12345, -121.12345) before localization and (37.12456, -121.12456) after localization.
-   2. __With ArKit/ArCore__ : With ArKit/ArCore phone can track the relative position so the position returned by GetXRCameraLocation() will  be [(35, 86) + (5, 10) = (40, 96)] => converted to GPS scale before localization and [(41, 81) + (5,10) = (46, 91)]=> converted to GPS scale after localization
+   2. __With ArKit/ArCore__ : With ArKit/ArCore phone can track the relative position so the position returned by GetXRCameraLocation() will  be [(35, 86) + (5, 10) = (40, 96)] => converted to `SPS` before localization and [(41, 81) + (5,10) = (46, 91)]=> converted to `SPS` after localization
 
 #### GetXRCameraLocationExample.cs
 
@@ -29,13 +32,13 @@ public class GetXRCameraLocationExample : MonoBehaviour
     private void Awake()
     {
         SturfeeEventManager.Instance.OnSessionReady += OnSessionReady;
-        SturfeeEventManager.Instance.OnLocalizationComplete += OnLocalizationComplete;        
+        SturfeeEventManager.Instance.OnLocalizationSuccessful += OnLocalizationSuccessful;        
     }
     
     private void OnDestroy()
     {
         SturfeeEventManager.Instance.OnSessionReady += OnSessionReady;
-        SturfeeEventManager.Instance.OnLocalizationComplete += OnLocalizationComplete;        
+        SturfeeEventManager.Instance.OnLocalizationSuccessful += OnLocalizationSuccessful;        
     }
     private void OnSessionReady()
     {
@@ -47,15 +50,14 @@ public class GetXRCameraLocationExample : MonoBehaviour
         XRSessionManager.GetSession().PerformLocalization();
     }
     
-    private void OnLocalizationComplete(AlignmentStatus status)
+    private void OnLocalizationSuccessful()
     {
-        if(status == AlignmentStatus.Done)
-        {
-            Debug.Log(" XR camera's vps-corrected location after localization : \n" +
-            "Latitude : "  + XRSessionManager.GetSession().GetXRCameraLocation().Latitude + " \n" +
-            "Longitude : "  + XRSessionManager.GetSession().GetXRCameraLocation().Longitude + " \n" +
-            "Height : "  + XRSessionManager.GetSession().GetXRCameraLocation().Height;
-        }
+        
+        Debug.Log(" XR camera's VPS-corrected location after localization : \n" +
+        "Latitude : "  + XRSessionManager.GetSession().GetXRCameraLocation().Latitude + " \n" +
+        "Longitude : "  + XRSessionManager.GetSession().GetXRCameraLocation().Longitude + " \n" +
+        "Height : "  + XRSessionManager.GetSession().GetXRCameraLocation().Height;
+        
     }
     
 }
