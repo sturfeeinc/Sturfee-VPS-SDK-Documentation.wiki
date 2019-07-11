@@ -71,19 +71,19 @@ ArCore                     |  ArKit
 :-------------------------:|:-------------------------:
 ![](https://sturfee-public-share.s3-us-west-1.amazonaws.com/Documentation/Images/GettingStarted/unity-sdk-arcore-provider.png)  |  ![](https://sturfee-public-share.s3-us-west-1.amazonaws.com/Documentation/Images/GettingStarted/unity-sdk-arkit-provider.png)
 
-  Setting up ArKit :
+### Setting up ArKit :
   
-        1. Find the `SturfeeXRSession` object in the scene and in the Provider Set dropdown in Inspector select IOS/ArKit Provider Set.
-        2. Add LocalizationManager prefab from Assets/Sturfee/SDK/Localization to your scene. This will take care of all aspects of localization, including the UI, calls to the sturfee VPS server, and event handling.
-        3. Add SturfeeUIManager prefab from Assets/Sturfee/Resources/UI/SturfeeUI which provides helpful UI functionality outside of localization
+1. Find the `SturfeeXRSession` object in the scene and in the Provider Set dropdown in Inspector select IOS/ArKit Provider Set.
+2. Add LocalizationManager prefab from Assets/Sturfee/SDK/Localization to your scene. This will take care of all aspects of localization, including the UI, calls to the sturfee VPS server, and event handling.
+3. Add SturfeeUIManager prefab from Assets/Sturfee/Resources/UI/SturfeeUI which provides helpful UI functionality outside of localization
  
- Setting up ArCore
+### Setting up ArCore
  
-        1. Go to `Edit->Project Settings->Player Settings` to open the Player Setting inspector window
-        2. Scroll down to `XR Settings` section and check `ArCore Supported`. Remember to uncheck if not working with ArCore
-        3. Find the `SturfeeXRSession` object in the scene and in the `Provider Set` dropdown in Inspector window, select `Android/ArCore Provider Set`.
-        5. Add LocalizationManager prefab from Assets/Sturfee/SDK/Localization to your scene. This will take care of all aspects of localization, including the UI, calls to the sturfee VPS server, and event handling.
-        6. Add SturfeeUIManager prefab from Assets/Sturfee/Resources/UI/SturfeeUI which provides helpful UI functionality outside of localization
+1. Go to `Edit->Project Settings->Player Settings` to open the Player Setting inspector window
+2. Scroll down to `XR Settings` section and check `ArCore Supported`. Remember to uncheck if not working with ArCore
+3. Find the `SturfeeXRSession` object in the scene and in the `Provider Set` dropdown in Inspector window, select `Android/ArCore Provider Set`.
+5. Add LocalizationManager prefab from Assets/Sturfee/SDK/Localization to your scene. This will take care of all aspects of localization, including the UI, calls to the sturfee VPS server, and event handling.
+6. Add SturfeeUIManager prefab from Assets/Sturfee/Resources/UI/SturfeeUI which provides helpful UI functionality outside of localization
 
 ## Build
 
@@ -112,8 +112,8 @@ After you deployed the build onto your device, go outside near the location wher
 
 ## Next Steps
 
-1. Now that you've set up the SDK, go check out the [Overview](/Overview/SDK%20Overview.md) to understand more about how our technology works so you can start building your own Sturfee VPS app.
-2. Also checkout the API reference for XRSession [here](/API%20Reference/XR.Core/Session/XRSessionManager.md)
+1. Now that you've set up the SDK, go check out the [Overview](Home) to understand more about how our technology works so you can start building your own Sturfee VPS app.
+2. Also checkout the API reference for XRSession [here](XRSessionManager)
 
 <b>Note<b> : IOS is not supported in sturfee VPS SDK v1.3
 
