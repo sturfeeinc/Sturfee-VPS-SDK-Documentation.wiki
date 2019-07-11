@@ -117,5 +117,5 @@ After you deployed the build onto your device, go outside near the location wher
 1. Now that you've set up the SDK, go check out the [Overview](Home) to understand more about how our technology works so you can start building your own Sturfee VPS app.
 2. Also checkout the API reference for XRSession [here](XRSessionManager)
 
-<b>Note<b> : IOS is not supported in sturfee VPS SDK v1.3
+<b>Note<b> : IOS is not supported in Sturfee-VPS-SDKv1.3
 
