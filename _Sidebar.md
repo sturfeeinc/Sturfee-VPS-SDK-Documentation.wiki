@@ -14,14 +14,14 @@
                <details>
                  <summary>Android</summary>
                    <li><a href = Android-Sensors> Android Sensors </a></li>
+                   <li><a href = ArCore> ArCore </a></li>
                </details>
                <details>
                  <summary>IOS</summary>
                    <li><a href = IOS-Sensors> IOS Sensors </a></li>
+                   <li><a href = ArKit> ArKit </a></li>    
                </details>
-              </blockQuote>
-              <li><a href = ArCore> ArCore </a></li>
-              <li><a href = ArKit> ArKit </a></li>    
+              </blockQuote>            
               <li><a href = Sample> Sample </a></li>    
          </details>
      </blockQuote>
