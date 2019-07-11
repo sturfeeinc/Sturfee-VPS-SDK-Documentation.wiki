@@ -20,7 +20,7 @@
           <blockQuote>
             <details>
               <summary>Constants</summary>
-                <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/Scan-Properties>  Scan  Properties </a></li>
+                <li><a href = Scan-Properties>  Scan  Properties </a></li>
             </details>          
             <details>
               <summary>Events</summary>
