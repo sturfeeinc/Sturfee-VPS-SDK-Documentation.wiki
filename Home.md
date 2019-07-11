@@ -15,7 +15,7 @@ VPS localization follows roughly the same flow for each app using the Sturfee-VP
 1. Initialize the XR Session using the [XRSessionManager](XRSessionManager) (Turns on the device camera and starts the GPS)
 2. Point the camera at the surroundings (take image(s))
 3. Ask the SDK to localize (send image(s) to the server)
-4. Wait for the localization to complete (server response; usually within 3-7 seconds)
+4. Wait for the localization to complete (server response; usually within 1-2 seconds)
 5. Initiate the AR experience (use your imagination!)
 
 
