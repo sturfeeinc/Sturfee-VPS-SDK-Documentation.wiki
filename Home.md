@@ -12,7 +12,7 @@ Using just a few pictures from your camera device, we are able to determine:
 ### VPS Localization Flow
 
 VPS localization follows roughly the same flow for each app using the Sturfee-VPS SDK.
-1. Initialize the XR Session using the [XRSessionManager](/API%20Reference/XR.Core/Session/XRSessionManager.md) (Turns on the device camera and starts the GPS)
+1. Initialize the XR Session using the [XRSessionManager](XRSessionManager) (Turns on the device camera and starts the GPS)
 2. Point the camera at the surroundings (take image(s))
 3. Ask the SDK to localize (send image(s) to the server)
 4. Wait for the localization to complete (server response; usually within 3-7 seconds)
@@ -39,7 +39,7 @@ While the Sturfee-VPS SDK can work on older versions of Unity, we are officially
 
     
 # Setup 
-We encourage you to go through the [Getting Started](/Quickstart/Getting%20Started.md) document.
+We encourage you to go through the [Getting Started](Getting-Started) document.
 
 1. Save Sturfee-VPS-SDK_v1.3 (provided only by Sturfee) in your local file system.
 2. Keep the token (provided only by sturfee) handy for next step.
@@ -48,8 +48,8 @@ We encourage you to go through the [Getting Started](/Quickstart/Getting%20Start
 
 # Testing
 
-    1. Depending on the platform select appropriate scene from Assets/Sturfee/Examples/
-    2. Make a build and step out on the streets and open the app
-    3. To begin with anything with this SDK you need to localize. Press Align/scan(Capture button) to localize yourself.
-    4. Once localization is complete, you can touch on any buildings/terrain that you can see and a grid will appear along with the direction in which the building/terrain is facing.
+1. Depending on the platform select appropriate scene from Assets/Sturfee/Examples/
+2. Make a build and step out on the streets and open the app
+3. To begin with anything with this SDK you need to localize. Press Align/scan(Capture button) to localize yourself.
+4. Once localization is complete, you can touch on any buildings/terrain that you can see and a grid will appear along with the direction in which the building/terrain is facing.
 
