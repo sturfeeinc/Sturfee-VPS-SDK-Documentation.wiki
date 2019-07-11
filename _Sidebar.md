@@ -119,8 +119,8 @@
             <blockQuote>
               <details>
                 <summary>Providers</summary>
-                   Providers
-                   Provider Set
+                   <li> <a href = Providers>Providers </a></li>
+                   <li> <a href=Provider-Set> Provider Set </a></li>
               </details>
             </blockQuote>
        </details>
