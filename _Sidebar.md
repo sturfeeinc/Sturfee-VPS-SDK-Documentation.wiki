@@ -72,25 +72,25 @@
                 </blockQuote>
             </details>
             <details>
-              <summary>Session</summary>
-                <li><a href = XRSessionManager> XRSessionManager </a></li>
-                  <blockQuote>
+              <summary>Session</summary>                
+                <blockQuote>
+                  <li><a href = XRSessionManager> XRSessionManager </a></li>
                   <details>
                     <summary>XRSessionManager</summary>
-                       <li><a href = PerformLocalization> PerformLocalization </a></li>
-                       <li><a href = CreateSessionWithConfig> CreateSessionWithConfig </a></li>
-                       <li><a href = GetSession> GetSession </a></li>
-                       <li><a href = DestroySession> DestroySession </a></li>
-                       <li><a href = DetectSurfaceAtPoint> DetectSurfaceAtPoint </a></li>
-                       <li><a href = GetXRCameraPosition> GetXRCameraPosition </a></li>
-                       <li><a href = GetXRCameraOrientation> GetXRCameraOrientation </a></li>
-                       <li><a href = GetXRCameraLocation> GetXRCameraLocation </a></li>
-                       <li><a href = GetLocationCorrection> GetLocationCorrection </a></li>
-                       <li><a href = GetOrientationCorrection> GetOrientationCorrection </a></li>
-                       <li><a href = GpsToLocalPosition> GpsToLocalPosition </a></li>
-                       <li><a href = LocalPositionToGps> LocalPositionToGps </a></li>
+                       <li><sub><a href = PerformLocalization> PerformLocalization </a></sub></li>
+                       <li><sub><a href = CreateSessionWithConfig> CreateSessionWithConfig </a></sub></li>
+                       <li><sub><a href = GetSession> GetSession </a></sub></li>
+                       <li><sub><a href = DestroySession> DestroySession </a></sub></li>
+                       <li><sub><a href = DetectSurfaceAtPoint> DetectSurfaceAtPoint </a></sub></li>
+                       <li><sub><a href = GetXRCameraPosition> GetXRCameraPosition </a></sub></li>
+                       <li><sub><a href = GetXRCameraOrientation> GetXRCameraOrientation </a></sub></li>
+                       <li><sub><a href = GetXRCameraLocation> GetXRCameraLocation </a></sub></li>
+                       <li><sub><a href = GetLocationCorrection> GetLocationCorrection </a></sub></li>
+                       <li><sub><a href = GetOrientationCorrection> GetOrientationCorrection </a></sub></li>
+                       <li><sub><a href = GpsToLocalPosition> GpsToLocalPosition </a></sub></li>
+                       <li><sub><a href = LocalPositionToGps> LocalPositionToGps </a></sub></li>
                   </details>
-                  </blockQuote>
+                </blockQuote>
             </details>
             <details>
               <summary>Tile</summary>
