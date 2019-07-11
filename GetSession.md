@@ -3,7 +3,7 @@
 public static XRSessionManager GetSession ()
 
 ## Description 
-Gets the current active Sturfee XR session. Returns Null if no session is created/active.
+Gets current active SturfeeXR Session. Returns Null if no session is created/active.
 
 
 ```
