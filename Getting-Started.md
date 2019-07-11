@@ -73,7 +73,7 @@ ArCore                     |  ArKit
 :-------------------------:|:-------------------------:
 ![](https://sturfee-public-share.s3-us-west-1.amazonaws.com/Documentation/Images/GettingStarted/unity-sdk-arcore-provider.png)  |  ![](https://sturfee-public-share.s3-us-west-1.amazonaws.com/Documentation/Images/GettingStarted/unity-sdk-arkit-provider.png)
 
-### Setting up ArKit :
+### Setting up ArKit *
   
 1. Find the `SturfeeXRSession` object in the scene and in the Provider Set dropdown in Inspector select IOS/ArKit Provider Set.
 2. Add LocalizationManager prefab from Assets/Sturfee/SDK/Localization to your scene. This will take care of all aspects of localization, including the UI, calls to the sturfee VPS server, and event handling.
@@ -96,7 +96,7 @@ ArCore                     |  ArKit
 3. Find the "Other Settings" in the Editor window and edit the **Package Name** to your choice
 4. Save and Build the Project
 
-### iOS
+### iOS *
 
 1. Go to File->Build Settings and change your platform to iOS
 2. Click the "Player Settings" button
@@ -117,5 +117,6 @@ After you deployed the build onto your device, go outside near the location wher
 1. Now that you've set up the SDK, go check out the [Overview](Home) to understand more about how our technology works so you can start building your own Sturfee VPS app.
 2. Also checkout the API reference for XRSession [here](XRSessionManager)
 
-<b>Note<b> : IOS is not supported in Sturfee-VPS-SDKv1.3
+
+<p> * <b>Note<b> : IOS is not supported in Sturfee-VPS-SDKv1.3</p>
 
