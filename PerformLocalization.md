@@ -4,7 +4,7 @@ public void PerformLocalization()
 
 ## Description
 
-Performs the localization using Sturfee VPS. [Localization](/Overview/What%20is%20Localization.md) implies correcting the position and orientation of XRCamera. If session is not localized, this function will require to capture multiple frames. After successful localization, it will only require one single frame to capture.
+Performs the localization using Sturfee VPS. [Localization](What-is-Localization) implies correcting the position and orientation of XRCamera. If session is not localized, this function will require to capture multiple frames. After successful localization, it will only require one single frame to capture.
 
 
 ### Events
