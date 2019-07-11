@@ -11,6 +11,6 @@ GetOrientation | Gets the world orientation of device in unity space* | `Quatern
 GetOffsetPosition | Gets the relative position in world space ** | `Vector3`
 
 `*` World orientation implies the orientation in respect to true north heading such that the forward Z-axis(north axis) at 45˚ is pointing North-east. Unity space implies orientation should be Unity Coordinates and not World coordinates  
-([OrientationUtils](/documentation/API%20Reference/XR.Core/Utilities/OrintationUtils.html ) )
+([OrientationUtils](OrientationUtils) )
 
 `**` World Space implies position with respect to true north heading and not the start position
