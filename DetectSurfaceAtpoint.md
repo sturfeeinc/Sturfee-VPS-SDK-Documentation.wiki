@@ -6,7 +6,6 @@ public void DetectSurfaceAtpoint(Vector2 screenPosition)
 
 Performs a server-side raycast from any point in the screen
 
-<b>Note</b> : This function is not available for tier 3
 ### Parameters
   Name |   Description
 ----------|---------
@@ -16,7 +15,7 @@ screenPosition | Point on screen to raycast from (screen coordinates)
 Event Name |   Description
 ----------|---------
 OnDetectSurfacePointLoading | Event called when `DetectSurfaceAtpoint` request is made to VPS Service
-OnCoverageCheckComplete | Event called when `DetectSurfaceAtpoint` request is complete. Returns a GPS position and a normal vector of the surface(buildings, terrains) that is hit by raycast.
+OnDetectSurfacePointComplete | Event called when `DetectSurfaceAtpoint` request is complete. Returns a GPS position and a normal vector of the surface(buildings, terrains) that is hit by raycast.
 OnDetectSurfacePointFailed | Event called when `DetectSurfaceAtpoint` request fails
 
 #### SurfaceDetection.cs
