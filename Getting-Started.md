@@ -12,7 +12,8 @@
 
 1. If it is the first time you are using this SDK then you can skip this step and start from step 2.
 
-         Before installing the package : 
+            Before installing the package : 
+         
             1. Delete folder GoogleARCore
             2. Delete folder Sturfee
             3. Delete folder UnityArKitPlugin
