@@ -12,16 +12,17 @@
 
 1. If it is the first time you are using this SDK then you can skip this step and start from step 2.
 
-   Before installing the package : 
-      1. Delete folder GoogleARCore
-      2. Delete folder Sturfee
-      3. Delete folder UnityArKitPlugin
-      4. Remove layers `sturfeeBuillding`, `sturfeeTerrain` and `sturfeeBackground` by selecting "Edit Layers" from `Layers` tab located top-right in Unity Editor
-      
-      After Installing the package (after step 3 below)
-      
-      1. If you have a scene outside Assets/Sturfee folder and that scene has `SturfeeXrSession` prefab, then delete that GameObject(don't delete prefab) and add it again from Assets/Sturfee/SDK
-      2. Go to Player Settings --> Other Settings and update `Scripting Runtime Version` from  .NET 3.5 to .NET 4.x
+         Before installing the package : 
+            1. Delete folder GoogleARCore
+            2. Delete folder Sturfee
+            3. Delete folder UnityArKitPlugin
+            4. Remove layers `sturfeeBuillding`, `sturfeeTerrain` and `sturfeeBackground` by selecting "Edit Layers" from `Layers` tab located top-right in Unity Editor
+
+            After Installing the package (after step 3 below)
+
+            1. If you have a scene outside Assets/Sturfee folder and that scene has `SturfeeXrSession` prefab, then delete that GameObject(don't delete prefab) and add it again from Assets/Sturfee/SDK
+            2. Go to Player Settings --> Other Settings and update `Scripting Runtime Version` from  .NET 3.5 to .NET 4.x
+
 
 
 1. Download Sturfee-VPS-SDK_v1.3.unitypackage provided by Sturfee
