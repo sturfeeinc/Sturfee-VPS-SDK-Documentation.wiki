@@ -74,9 +74,9 @@
             <details>
               <summary>Session</summary>                
                 <blockQuote>
-                  <li><a href = XRSessionManager> XRSessionManager </a></li>
+                  <li><sub><a href = XRSessionManager> XRSessionManager </a></sub></li>
                   <details>
-                    <summary>XRSessionManager</summary>
+                    <summary><sub>XRSessionManager</sub></summary>
                        <li><sub><a href = PerformLocalization> PerformLocalization </a></sub></li>
                        <li><sub><a href = CreateSessionWithConfig> CreateSessionWithConfig </a></sub></li>
                        <li><sub><a href = GetSession> GetSession </a></sub></li>
