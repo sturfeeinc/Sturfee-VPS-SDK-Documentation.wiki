@@ -1,14 +1,14 @@
 <details>
   <summary>Overview</summary>
 
-   * [SDK Overview](https://github.com/sturfeeinc/sdk-documentation/wiki)
+   * [SDK Overview](Home)
    * [What is Localization](What-is-Localization%3F)
 </details>
 
 <details>
   <summary>Quickstart</summary>
 
-   * [Getting Started](https://github.com/sturfeeinc/sdk-documentation/wiki/Getting-Started)
+   * [Getting Started](Getting-Started)
    * Scenes
 </details>
 
@@ -24,24 +24,24 @@
             </details>          
             <details>
               <summary>Events</summary>
-                <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/SturfeeEventManager> SturfeeEventManager </a></li>                
+                <li><a href = SturfeeEventManager> SturfeeEventManager </a></li>                
             </details>        
             <details>
               <summary>Features</summary>
-                <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/SturfeeConfiguration> SturfeeConfiguration </a></li>
-                <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/SturfeeSubscriptionManager> SturfeeSubscriptionManager </a></li>
+                <li><a href = SturfeeConfiguration> SturfeeConfiguration </a></li>
+                <li><a href = SturfeeSubscriptionManager> SturfeeSubscriptionManager </a></li>
             </details>
             <details>
               <summary>Localization</summary>
-                <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/ErrorType> ErrorType </a></li>
+                <li><a href = ErrorType> ErrorType </a></li>
             </details>  
             <details>
               <summary>Models</summary>
                 <blockQuote>
                   <details>
                     <summary>Location</summary>
-                       <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/GpsPosition> GpsPosition </a></li>
-                       <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/UtmPosition> UtmPosition </a></li>
+                       <li><a href = GpsPosition> GpsPosition </a></li>
+                       <li><a href = UtmPosition> UtmPosition </a></li>
                   </details>
                 </blockQuote>
             </details>
@@ -50,30 +50,30 @@
                 <blockQuote>
                 <details>
                   <summary>Interfaces</summary>
-                     <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/IGpsProvider> IGpsProvider </a></li>
-                     <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/IImuProvider> IImuProvider </a></li>
-                     <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/IVideoProvider> IVideoProvider </a></li>
+                     <li><a href = IGpsProvider> IGpsProvider </a></li>
+                     <li><a href = IImuProvider> IImuProvider </a></li>
+                     <li><a href = IVideoProvider> IVideoProvider </a></li>
                 </details>
                 </blockQuote>
             </details>
             <details>
               <summary>Session</summary>
-                <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/XRSessionManager> XRSessionManager </a></li>
+                <li><a href = XRSessionManager> XRSessionManager </a></li>
                   <blockQuote>
                   <details>
                     <summary>XRSessionManager</summary>
-                       <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/PerformLocalization> PerformLocalization </a></li>
-                       <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/CreateSessionWithConfig> CreateSessionWithConfig </a></li>
-                       <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/GetSession> GetSession </a></li>
-                       <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/DestroySession> DestroySession </a></li>
-                       <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/DetectSurfaceAtPoint> DetectSurfaceAtPoint </a></li>
-                       <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/GetXRCameraPosition> GetXRCameraPosition </a></li>
-                       <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/GetXRCameraOrientation> GetXRCameraOrientation </a></li>
-                       <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/GetXRCameraLocation> GetXRCameraLocation </a></li>
-                       <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/GetLocationCorrection> GetLocationCorrection </a></li>
-                       <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/GetOrientationCorrection> GetOrientationCorrection </a></li>
-                       <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/GpsToLocalPosition> GpsToLocalPosition </a></li>
-                       <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/LocalPositionToGps> LocalPositionToGps </a></li>
+                       <li><a href = PerformLocalization> PerformLocalization </a></li>
+                       <li><a href = CreateSessionWithConfig> CreateSessionWithConfig </a></li>
+                       <li><a href = GetSession> GetSession </a></li>
+                       <li><a href = DestroySession> DestroySession </a></li>
+                       <li><a href = DetectSurfaceAtPoint> DetectSurfaceAtPoint </a></li>
+                       <li><a href = GetXRCameraPosition> GetXRCameraPosition </a></li>
+                       <li><a href = GetXRCameraOrientation> GetXRCameraOrientation </a></li>
+                       <li><a href = GetXRCameraLocation> GetXRCameraLocation </a></li>
+                       <li><a href = GetLocationCorrection> GetLocationCorrection </a></li>
+                       <li><a href = GetOrientationCorrection> GetOrientationCorrection </a></li>
+                       <li><a href = GpsToLocalPosition> GpsToLocalPosition </a></li>
+                       <li><a href = LocalPositionToGps> LocalPositionToGps </a></li>
                   </details>
                   </blockQuote>
             </details>
@@ -82,18 +82,18 @@
                 <blockQuote>
                   <details>
                     <summary>Models</summary>
-                        <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/SturfeeUnityTile> SturfeeUnityTile </a></li>
+                        <li><a href = SturfeeUnityTile> SturfeeUnityTile </a></li>
                   </details
                 </blockQuote>
             </details>
             <details>
               <summary>Utilities</summary>
-                 <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/BackgroundCameraRenderer> BackgroundCameraRenderer </a></li>
-                 <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/OrientationUtils> OrientationUtils </a></li>
+                 <li><a href = BackgroundCameraRenderer> BackgroundCameraRenderer </a></li>
+                 <li><a href = OrientationUtils> OrientationUtils </a></li>
               <blockQuote>
                 <details>
                   <summary>Extensions</summary>
-                    <li><a href = https://github.com/sturfeeinc/sdk-documentation/wiki/LocationExtentions> LocationExtentions </a></li>
+                    <li><a href = LocationExtentions> LocationExtentions </a></li>
                 </details>
               </blockQuote
             </details>
