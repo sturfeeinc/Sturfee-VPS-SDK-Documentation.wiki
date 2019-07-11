@@ -5,7 +5,7 @@ This scene represents how XRSession can be initialized with ArCore. Notice the P
 
 ### GameObjects :
 
-  __SturfeeXrSession__ : Initializes XRSession using the the selected provider set in ProviderSet dropdown. 
+  __SturfeeXrSession__ : Initializes XRSession using the the selected provider set in ProviderSet dropdown.    
   __LocalizationManager__ : Handles all aspects of localization, including the UI, calls to the Sturfee VPS server, and event handling.  
   __SturfeeUIManager__ : Provides helpful UI functionality outside of localization.  
   __SturfeeXRCamera__ : Applies Pose obtained from XRSession to XRCamera. XRCamera GameObject should have the tag `XRCamera`   
