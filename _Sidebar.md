@@ -2,7 +2,7 @@
   <summary>Overview</summary>
 
    * [SDK Overview](https://github.com/sturfeeinc/sdk-documentation/wiki)
-   * [What is Localization](https://github.com/sturfeeinc/sdk-documentation/wiki/What-is-Localization%3F)
+   * [What is Localization](/What-is-Localization%3F)
 </details>
 
 <details>
