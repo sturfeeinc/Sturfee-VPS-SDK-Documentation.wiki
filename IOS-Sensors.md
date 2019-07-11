@@ -6,11 +6,19 @@ This scene represents how XRSession can be initialized for any IOS device. Notic
 
 ### GameObjects :
 
-  __SturfeeXrSession__ : Initializes XRSession using the the selected provider set in ProviderSet dropdown. 
+  __SturfeeXrSession__ : Initializes XRSession using the the selected provider set in ProviderSet dropdown.   
+ 
   __LocalizationManager__ : Handles all aspects of localization, including the UI, calls to the Sturfee VPS server, and event handling.  
-  __UIManager__ : Provides helpful UI functionality outside of localization.  
-  __SturfeeXRCamera__ : Applies Pose obtained from XRSession to XRCamera. XRCamera GameObject should have the tag `XRCamera`  
-  __SturfeeXRLight__ : A GameObject with Light component which gets its intensity and color values from XRSession. SturfeeXRLight Gameobject should have the tag `XRLight`  
-  __LookUpTrigger__ : Requires the user to orient their phone camera upwards before localizing.
+
+  __SturfeeUIManager__ : Provides helpful UI functionality outside of localization.  
+
+  __SturfeeXRCamera__ : Applies Pose obtained from XRSession to XRCamera. XRCamera GameObject should have the tag `XRCamera`   
+
+  __SturfeeXRLight__ : A GameObject with Light component which gets its intensity and color values based on sun's direction at the location provided by GPS Provider.   
+
+  __LookUpTrigger__ : Requires the user to orient their phone camera upwards before localizing.  
+ 
+  __HelloVPS__ : Example script that demonstrates how to use Sturfee-VPS API calls after localization is complete. Also includes calls to perform Relocalization
+
 
 
