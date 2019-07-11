@@ -4,7 +4,7 @@ public Quaternion GetXRCameraOrientation ()
 
 ## Description
 
-Gets orientation in Unity local coordinate system. This position can be set on to XRCamera's `transform.rotation`. 
+Gets orientation in Unity Coordinate System(`UCS`). This is the position that can be set on XRCamera's `transform.rotation`. 
 
 #### GetXRCameraOrientationExample.cs
 
@@ -18,13 +18,13 @@ public class GetXRCameraOrientationExample : MonoBehaviour
     private void Awake()
     {
         SturfeeEventManager.Instance.OnSessionReady += OnSessionReady;
-        SturfeeEventManager.Instance.OnLocalizationComplete += OnLocalizationComplete;        
+        SturfeeEventManager.Instance.OnLocalizationSuccessful += OnLocalizationSuccessful;        
     }
     
     private void OnDestroy()
     {
-        SturfeeEventManager.Instance.OnSessionReady += OnSessionReady;
-        SturfeeEventManager.Instance.OnLocalizationComplete += OnLocalizationComplete;        
+        SturfeeEventManager.Instance.OnSessionReady -= OnSessionReady;
+        SturfeeEventManager.Instance.OnLocalizationSuccessful -= OnLocalizationSuccessful;        
     }
     private void OnSessionReady()
     {
@@ -32,12 +32,10 @@ public class GetXRCameraOrientationExample : MonoBehaviour
         XRSessionManager.GetSession().PerformLocalization();
     }
     
-    private void OnLocalizationComplete(AlignmentStatus status)
+    private void OnLocalizationSuccessful()
     {
-        if(status == AlignmentStatus.Done)
-        {
-            Debug.Log("XR camera's vps-corrected orientation after localization : "  + XRSessionManager.GetSession().GetXRCameraOrientation());
-        }
+       Debug.Log("XR camera's VPS-corrected orientation after localization : "  + XRSessionManager.GetSession().GetXRCameraOrientation());
+
     }
     
 }
