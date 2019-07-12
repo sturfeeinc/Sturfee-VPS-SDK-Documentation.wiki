@@ -26,17 +26,17 @@
 
 
 
-1. Download Sturfee-VPS-SDK_v1.3.unitypackage provided by Sturfee
-2. In Unity, go to `Assets->Import Package->Custom Package...` and navigate to the file you downloaded in step 1
-3. After the package is imported, go to Sturfee->Configure in the main menu
+2. Download `Sturfee-VPS-SDK_v1.3.unitypackage` provided by Sturfee
+3. In Unity, go to `Assets->Import Package->Custom Package...` and navigate to the file you downloaded in step 2
+4. After the package is imported, go to Sturfee->Configure in the main menu
 
    ![alt text](https://s3-us-west-1.amazonaws.com/sturfee-public-share/Documentation/Images/GettingStarted/unity-sdk_sturfee-menu-1.JPG "Sturfee Menu")
    
-4. Paste your access token that was provided by Sturfee and hit "Request Access"
+5. Paste your access token that was provided by Sturfee and hit "Request Access"
 
    ![alt text](https://s3-us-west-1.amazonaws.com/sturfee-public-share/Documentation/Images/GettingStarted/unity-sdk_request-access-1.JPG "Request Access")
    
-5. This should unlock more options in the Sturfee Editor window. Keep this window open for the next section.
+6. This should unlock more options in the Sturfee Editor window. Keep this window open for the next section.
 
    ![alt text](https://s3-us-west-1.amazonaws.com/sturfee-public-share/Documentation/Images/GettingStarted/unity-sdk_access-success-1.JPG "Access Granted")
    
