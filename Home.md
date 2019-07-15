@@ -1,7 +1,6 @@
 # About the SDK
 ### Localization and Geometry Detection
-GPS is used in all modern location-based applications to detect the position of the user in the world. However, GPS measurements (latitude, longitude, altitude) are insufficient for Augmented Reality applications. Overlaying the real world with digital data needs more than just GPS – it needs __Visual Positioning Service__ or VPS.
-Sturfee has developed the world’s first city-scale VPS using cutting edge advancements in satellite imaging, deep learning, geometrical computer vision, and big data to provide on-the-ground localization and environmental awareness to cameras based on what’s seen from the sky.
+Sturfee has developed the world’s first city-scale Visual Positioning Service (VPS) using cutting edge advancements in satellite imaging, deep learning, geometrical computer vision, and big data to provide on-the-ground localization and environmental awareness to cameras based on what’s seen from the sky.
 Using just a few pictures from your camera device, we are able to determine:
 
 
@@ -12,7 +11,7 @@ Using just a few pictures from your camera device, we are able to determine:
 ### VPS Localization Flow
 
 VPS localization follows roughly the same flow for each app using the Sturfee-VPS SDK.
-1. Initialize the XR Session using the [XRSessionManager](XRSessionManager) (Turns on the device camera and starts the GPS)
+1. Initialize the XR Session using the [XRSessionManager](XRSessionManager) (Turns on the device camera and sensors)
 2. Point the camera at the surroundings (take image(s))
 3. Ask the SDK to localize (send image(s) to the server)
 4. Wait for the localization to complete (server response; usually within 1-2 seconds)
