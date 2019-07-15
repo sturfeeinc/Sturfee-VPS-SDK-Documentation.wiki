@@ -2,11 +2,11 @@
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ___Localization (noun)__: the process of determining an object’s position in 3D space._ 
 
-The core of what we provide is for camera-embedded devices like smartphones, AR glasses, and even drones to use computer vision and AI to determine their location in the world, otherwise known as “localization” in AR speak. This is the very first step of any AR experience because unlike in VR, where the app always knows where the user is in the virtual environment, every time an AR launches, it has no idea where the user is in the real world. 
+The core of what we provide is for camera-embedded devices like smartphones, AR glasses, and even drones to use computer vision and AI to determine their location and orientation in the world, otherwise known as “localization” in AR speak. This is the very first step of any AR experience because unlike in VR, where the app always knows where the user is in the virtual environment, every time an AR launches, it has no idea where the user is in the real world. 
 
 Today the most common way for apps to determine your location is through GPS which relies on satellites talking to the receiver chip in your phone. For the most part this system works brilliantly and has brought us many essential apps from booking your Uber to finding your lunch over Yelp. However, when it comes to AR, GPS isn’t nearly accurate enough to overlay digital information across the real world, often putting you tens if not hundreds of meters from your true position in dense urban environments where the satellites can’t get good reads.
 
-Furthermore, GPS also won’t be able to determine which direction you’re facing (aka orientation) and instead relies on your phone’s compass, which has its own set of problems. All together, this renders the current smartphone setup ill suited for AR and you end up getting stuff like this:
+To determine the camera's orientation, the common way is to rely on the phone’s IMU sensors, which are sensitive to external environmental factors, thereby resulting in insufficient accuracy. All together, this renders the current smartphone setup ill suited for AR and you end up getting stuff like this:
 
 ![alt text](https://s3-us-west-1.amazonaws.com/sturfee-public-share/Documentation/Images/What+is+localization/Yelp+AR.png)
 
