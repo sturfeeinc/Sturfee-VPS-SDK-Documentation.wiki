@@ -21,7 +21,7 @@ VPS localization follows roughly the same flow for each app using the Sturfee-VP
 
 # Requirements
 
-In order to use VPS, we have several hardware and software requirements.
+In order to use VPS, we have few hardware and software requirements.
 
 #### Outdoors ONLY
 
@@ -29,8 +29,7 @@ Sturfee VPS technology only works on the streets! So go outside and experience w
 
 #### GPS Accuracy: 30m
 
-We use GPS coordinates as a proxy for your rough position and then fine tune that with VPS. As such, VPS won’t work correctly if your GPS is off by more than 30 meters. 
-
+In the current version of VPS, we use the device's GPS sensor to get an initial location and search within 30 meters of this location to perform accurate localization.  
 
 #### Unity: version 2018.2.10f1
 
@@ -40,8 +39,8 @@ While the Sturfee-VPS SDK can work on older versions of Unity, we are officially
 # Setup 
 We encourage you to go through the [Getting Started](Getting-Started) document.
 
-1. Save Sturfee-VPS-SDK_v1.3 (provided only by Sturfee) in your local file system.
-2. Keep the token (provided only by sturfee) handy for next step.
+1. Save Sturfee-VPS-SDK_v1.3 (provided upon request) in your local file system.
+2. Keep the token (provided upon request) handy for next step.
 3. Import the package from step 1 into Unity (Double-click the package or drag-drop in Unity)
 4. `Sturfee -> Configure` window and paste the token from step 2 in API key (under Subscription tab) and hit "Request Access"    
 
@@ -49,6 +48,6 @@ We encourage you to go through the [Getting Started](Getting-Started) document.
 
 1. Depending on the platform select appropriate scene from Assets/Sturfee/Examples/
 2. Make a build and step out on the streets and open the app
-3. To begin with anything with this SDK you need to localize. Press Align/scan(Capture button) to localize yourself.
-4. Once localization is complete, you can touch on any buildings/terrain that you can see and a grid will appear along with the direction in which the building/terrain is facing.
+3. The first step of this SDK is localization. Press Align/Scan(Capture button) to localize yourself.
+4. Once localization is complete, you can touch on any buildings/terrain on your phone screen and a grid will appear along with the orientation of the building/terrain plane.
 
