@@ -10,7 +10,7 @@ Before localization it returns null.
 
 This is the exact same GPS position that is returned from Sturfee-VPS localization service when localization call is made. 
 
-GetLocationCorrection() does not add any relative position(or IMU Offset position). To get the location with relative position added use [GetXRCameraLocation](GetXRCameraLocation)
+GetLocationCorrection() does not add any relative position(or [ImuProvider's](IImuProvider) Offset position). To get the location with relative position added use [GetXRCameraLocation](GetXRCameraLocation)
 
 #### GetLocationCorrectionExample.cs
 
