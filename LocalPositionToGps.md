@@ -21,7 +21,7 @@ public class LocalPositionToGpsExample : MonoBehaviour
     
     private void OnDestroy()
     {
-        SturfeeEventManager.Instance.OnSessionReady += OnSessionReady;
+        SturfeeEventManager.Instance.OnSessionReady -= OnSessionReady;
     }
     
     private void OnSessionReady()
