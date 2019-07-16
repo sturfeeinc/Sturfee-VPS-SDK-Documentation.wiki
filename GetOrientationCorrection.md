@@ -24,13 +24,13 @@ public class GetLocationCorrectionExample : MonoBehaviour
     private void Awake()
     {
         SturfeeEventManager.Instance.OnSessionReady += OnSessionReady;
-        SturfeeEventManager.Instance.OnLocalizationComplete += OnLocalizationComplete;        
+        SturfeeEventManager.Instance.OnLocalizationSuccessful += OnLocalizationSuccessful;        
     }
     
     private void OnDestroy()
     {
-        SturfeeEventManager.Instance.OnSessionReady += OnSessionReady;
-        SturfeeEventManager.Instance.OnLocalizationComplete += OnLocalizationComplete;        
+        SturfeeEventManager.Instance.OnSessionReady -= OnSessionReady;
+        SturfeeEventManager.Instance.OnLocalizationSuccessful -= OnLocalizationSuccessful;        
     }
     private void OnSessionReady()
     {
@@ -42,12 +42,9 @@ public class GetLocationCorrectionExample : MonoBehaviour
         XRSessionManager.GetSession().PerformLocalization();
     }
     
-    private void OnLocalizationComplete(AlignmentStatus status)
-    {
-        if(status == AlignmentStatus.Done)
-        {
-            Debug.Log(" Orientation correction after localization : " + XRSessionManager.GetSession().GetOrientationCorrection());          
-        }
+    private void OnLocalizationSuccessful()
+    {      
+       Debug.Log(" Orientation correction after localization : " + XRSessionManager.GetSession().GetOrientationCorrection());                 
     }
     
 }
