@@ -32,7 +32,7 @@ public class GpsToLocalPositionExample : MonoBehaviour
         gps.Longitude = -121.12345
         gps.Height = 37.12345;
         
-        Debug.Log("GPS (" + gps.Latitude + ", " +  gps.Longitude + ") in unity local coordinate system equals to : + XRSessionManager.GetSession().GpsToLocalPosition(gps);
+        Debug.Log("GPS (" + gps.Latitude + ", " +  gps.Longitude + ") in unity coordinate system equals to : + XRSessionManager.GetSession().GpsToLocalPosition(gps);
     }
       
     
