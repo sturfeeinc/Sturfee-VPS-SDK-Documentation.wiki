@@ -4,10 +4,13 @@ public GpsPosition GetLocationCorrection ()
 
 ## Description
 
-Gets the location correction after localization is performed. Before localization returns null.
+Gets the location correction after localization is performed. 
+
+Before localization it returns null.
+
 This is the exact same GPS position that is returned from Sturfee-VPS localization service when localization call is made. 
 
-GetLocationCorrection() does not add any relative position(or IMU Offset position). To get the location with relative position added use GetXRCameraLocation()[TODO: link]
+GetLocationCorrection() does not add any relative position(or IMU Offset position). To get the location with relative position added use (GetXRCameraLocation)[GetXRCameraLocation]
 
 #### GetLocationCorrectionExample.cs
 
