@@ -29,8 +29,8 @@ public class GetLocationCorrectionExample : MonoBehaviour
     
     private void OnDestroy()
     {
-        SturfeeEventManager.Instance.OnSessionReady += OnSessionReady;
-        SturfeeEventManager.Instance.OnLocalizationSuccessful += OnLocalizationSuccessful;        
+        SturfeeEventManager.Instance.OnSessionReady -= OnSessionReady;
+        SturfeeEventManager.Instance.OnLocalizationSuccessful -= OnLocalizationSuccessful;        
     }
     private void OnSessionReady()
     {
