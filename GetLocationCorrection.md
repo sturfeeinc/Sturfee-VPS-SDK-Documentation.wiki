@@ -24,13 +24,13 @@ public class GetLocationCorrectionExample : MonoBehaviour
     private void Awake()
     {
         SturfeeEventManager.Instance.OnSessionReady += OnSessionReady;
-        SturfeeEventManager.Instance.OnLocalizationComplete += OnLocalizationComplete;        
+        SturfeeEventManager.Instance.OnLocalizationSuccessful += OnLocalizationSuccessful;        
     }
     
     private void OnDestroy()
     {
         SturfeeEventManager.Instance.OnSessionReady += OnSessionReady;
-        SturfeeEventManager.Instance.OnLocalizationComplete += OnLocalizationComplete;        
+        SturfeeEventManager.Instance.OnLocalizationSuccessful += OnLocalizationSuccessful;        
     }
     private void OnSessionReady()
     {
@@ -42,15 +42,12 @@ public class GetLocationCorrectionExample : MonoBehaviour
         XRSessionManager.GetSession().PerformLocalization();
     }
     
-    private void OnLocalizationComplete(AlignmentStatus status)
+    private void OnLocalizationSuccessful()
     {
-        if(status == AlignmentStatus.Done)
-        {
             Debug.Log("XR camera's vps-corrected location after localization : \n" +
             "Latitude : "  + XRSessionManager.GetSession().GetLocationCorrection().Latitude + " \n" +
             "Longitude : "  + XRSessionManager.GetSession().GetLocationCorrection().Longitude + " \n" +
             "Height : "  + XRSessionManager.GetSession().GetLocationCorrection().Height;
-        }
     }
     
 }
