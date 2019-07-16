@@ -4,10 +4,13 @@ public Quaternion GetOrientationCorrection ()
 
 ## Description
 
-Gets the orientation correction that can be applied to ImuProvider's orientation. Before localization returns Identity Quaternion.
-This is the exact same orientation that is returned from Sturfee-VPS localization service when localization call is made. 
+Gets the orientation correction that can be applied to ImuProvider's orientation.
 
-This orientation correction(or offset orientation) which when multiplied with ImuProvider's orientation gives the orientation that can be applied to XR Camera. Refer GetXRCameraOrientation[TODO: link]
+Before localization returns Identity Quaternion.
+
+This is the orientation that is returned from Sturfee-VPS localization service when localization call is made. 
+
+This orientation correction(or offset orientation) which when multiplied with ImuProvider's orientation gives the orientation that can be applied to XR Camera. Refer [GetXRCameraOrientation](GetXRCameraOrientation)
 
 #### GetOrientationCorrectionExample.cs
 
