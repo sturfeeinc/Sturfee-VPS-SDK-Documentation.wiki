@@ -1,4 +1,4 @@
-
+    GetOrientationCorrection is Obsolete v1.4 onwards. Refer [GetYawOrientationCorrection](GetYawOrientationCorrection) and [GetPitchOrientationCorrection](GetPitchOrientationCorrection)
 
 public Quaternion GetOrientationCorrection ()
 
