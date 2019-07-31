@@ -26,7 +26,7 @@
 
 
 
-2. Download `Sturfee-VPS-SDK_v1.3.unitypackage` provided by Sturfee
+2. Download `Sturfee-VPS-SDK_v1.4.unitypackage` provided by Sturfee
 3. In Unity, go to `Assets->Import Package->Custom Package...` and navigate to the file you downloaded in step 2
 4. After the package is imported, go to Sturfee->Configure in the main menu
 
@@ -116,7 +116,4 @@ After you deployed the build onto your device, go outside near the location wher
 
 1. Now that you've set up the SDK, go check out the [Overview](Home) to understand more about how our technology works so you can start building your own Sturfee VPS app.
 2. Also checkout the API reference for XRSession [here](XRSessionManager)
-
-
-<p> * <b>Note<b> : IOS is not supported in Sturfee-VPS-SDKv1.3</p>
 
