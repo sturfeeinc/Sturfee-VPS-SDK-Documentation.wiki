@@ -12,7 +12,7 @@ This orientation correction(or offset orientation) which when pre-multiplied wit
 
 Refer [GetXRCameraOrientation](GetXRCameraOrientation)
 
-#### GetOrientationCorrectionExample.cs
+#### GetYawOrientationCorrectionExample.cs
 
 ```
 using Sturfee.Unity.XR.Core.Session;
@@ -34,7 +34,7 @@ public class GetYawOrientationCorrectionExample : MonoBehaviour
     }
     private void OnSessionReady()
     {
-        if(XRSessionManager.GetSession().GetyawOrientationCorrection() == Quaternion.Identity)
+        if(XRSessionManager.GetSession().GetYawOrientationCorrection() == Quaternion.Identity)
         {
             Debug.Log("GetYawOrientationCorrection() returns Identity before localization");
         }
