@@ -87,6 +87,8 @@
                        <li><sub><a href = GetXRCameraLocation> GetXRCameraLocation </a></sub></li>
                        <li><sub><a href = GetLocationCorrection> GetLocationCorrection </a></sub></li>
                        <li><sub><a href = GetOrientationCorrection> GetOrientationCorrection </a></sub></li>
+                       <li><sub><a href = GetYawOrientationCorrection> GetYawOrientationCorrection </a></sub></li>
+                       <li><sub><a href = GetPitchOrientationCorrection> GetPitchOrientationCorrection </a></sub></li>
                        <li><sub><a href = GpsToLocalPosition> GpsToLocalPosition </a></sub></li>
                        <li><sub><a href = LocalPositionToGps> LocalPositionToGps </a></sub></li>
                   </details>
