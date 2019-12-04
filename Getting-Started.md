@@ -26,7 +26,7 @@
 
 
 
-2. Download `Sturfee-VPS-SDK_v1.4.1.unitypackage` provided by Sturfee
+2. Download `Sturfee-VPS-SDK_v1.4.3.unitypackage` provided by Sturfee
 3. In Unity, go to `Assets->Import Package->Custom Package...` and navigate to the file you downloaded in step 2
 4. After the package is imported, go to Sturfee->Configure in the main menu
 
