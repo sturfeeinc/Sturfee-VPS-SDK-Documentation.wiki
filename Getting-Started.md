@@ -2,11 +2,11 @@
 
 ## Prerequisites
 
-- Unity 2018.2.10f1
+- Unity 2019.3.15f1
 - Unity Android Module (**even if you are not building to Android**)
 - Unity iOS Module (**even if you are not building to iOS**)
 
-   ![alt text](https://s3-us-west-1.amazonaws.com/sturfee-public-share/Documentation/Images/GettingStarted/unity-sdk_prereq_4.png "Android and iOS Modules")
+   ![alt text](https://s3-us-west-1.amazonaws.com/sturfee-public-share/Documentation/Unity+2.0/Modules.png "Android and iOS Modules")
 
 ## Unity SDK Setup
 
@@ -21,22 +21,23 @@
 
             After Installing the package (after step 3 below)
 
-            1. If you have a scene outside Assets/Sturfee folder and that scene has `SturfeeXrSession` prefab, then delete that GameObject(don't delete prefab) and add it again from Assets/Sturfee/SDK
+            1. If you have a scene outside Assets/Sturfee folder and that scene has `SturfeeXrSession` prefab, then delete that GameObject(don't delete prefab) and add it again from Sturfee-->Configure window by going to objects tab and selecting `Create SturfeeXRSession`
             2. Go to Player Settings --> Other Settings and update `Scripting Runtime Version` from  .NET 3.5 to .NET 4.x
 
 
-
-2. Download `Sturfee-VPS-SDK_v1.4.3.unitypackage` provided by Sturfee
+2. Download `Sturfee-VPS-SDK_v1.4.5x.unitypackage` provided by Sturfee
 3. In Unity, go to `Assets->Import Package->Custom Package...` and navigate to the file you downloaded in step 2
 4. After the package is imported, go to Sturfee->Configure in the main menu
 
    ![alt text](https://s3-us-west-1.amazonaws.com/sturfee-public-share/Documentation/Images/GettingStarted/unity-sdk_sturfee-menu-1.JPG "Sturfee Menu")
    
-5. Paste your access token that was provided by Sturfee and hit "Request Access"
+5. Open Package Manager window and add `Multiplayer HLAPI` and `XR Legacy Input Helpers` packages
+
+6. Paste your access token that was provided by Sturfee and hit "Request Access"
 
    ![alt text](https://s3-us-west-1.amazonaws.com/sturfee-public-share/Documentation/Images/GettingStarted/unity-sdk_request-access-1.JPG "Request Access")
    
-6. This should unlock more options in the Sturfee Editor window. Keep this window open for the next section.
+7. This should unlock more options in the Sturfee Editor window. Keep this window open for the next section.
 
    ![alt text](https://s3-us-west-1.amazonaws.com/sturfee-public-share/Documentation/Images/GettingStarted/unity-sdk_access-success-1.JPG "Access Granted")
    
