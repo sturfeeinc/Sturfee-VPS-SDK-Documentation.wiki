@@ -22,7 +22,6 @@
             After Installing the package (after step 3 below)
 
             1. If you have a scene outside Assets/Sturfee folder and that scene has `SturfeeXrSession` prefab, then delete that GameObject(don't delete prefab) and add it again from Sturfee-->Configure window by going to objects tab and selecting `Create SturfeeXRSession`
-            2. Go to Player Settings --> Other Settings and update `Scripting Runtime Version` from  .NET 3.5 to .NET 4.x
 
 
 2. Download `Sturfee-VPS-SDK_v1.4.5x.unitypackage` provided by Sturfee
